@@ -1,3 +1,5 @@
+import { API } from "../../core/api";
+
 document.addEventListener('DOMContentLoaded', async () => {
     // 1. Пользователь + id лайкнутых треков.
     // GET /api/songs не сообщает, лайкнут ли трек текущим пользователем,

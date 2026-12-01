@@ -1,3 +1,5 @@
+import { API } from "../../core/api";
+
 document.addEventListener('DOMContentLoaded', async () => {
     // 1. Подсветка активной страницы в меню
     const path = window.location.pathname;

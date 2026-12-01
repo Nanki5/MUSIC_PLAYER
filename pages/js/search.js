@@ -1,3 +1,5 @@
+import { API } from "../../core/api";
+
 document.addEventListener('DOMContentLoaded', () => {
     const input   = document.getElementById('searchInput');
     const results = document.getElementById('searchResults');

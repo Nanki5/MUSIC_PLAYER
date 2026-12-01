@@ -1,3 +1,5 @@
+import { API } from "../../core/api";
+
 document.querySelector('.login__form').addEventListener('submit', async e => {
     e.preventDefault();
     const login    = (e.target.login || e.target.email).value.trim();

@@ -1,3 +1,5 @@
+import { API } from "../../core/api";
+
 document.addEventListener('DOMContentLoaded', async () => {
     const user = await API.requireAuth('login.html');
     if (!user) return;
