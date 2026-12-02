@@ -1,4 +1,4 @@
-import { API } from "../../core/api";
+import { API } from "../../core/api.js";
 
 document.querySelector('.registration__form').addEventListener('submit', async e => {
     e.preventDefault();

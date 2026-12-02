@@ -1,4 +1,4 @@
-import { API } from "../../core/api";
+import { API } from "../../core/api.js";
 
 document.addEventListener('DOMContentLoaded', async () => {
     // 1. Подсветка активной страницы в меню
