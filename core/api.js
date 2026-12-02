@@ -147,5 +147,3 @@ export const API = {
     return mapPlaylist(playlist);
   },
 };
-
-window.API = API;
